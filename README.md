@@ -7,3 +7,4 @@ My Python backend development learning repository.
 - Functions
 - Data structures
 - Git and GitHub
+My first GitHub laboratory work.
